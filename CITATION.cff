@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "PRISM: exact checks for full retention under positive error tolerance"
+authors:
+  - family-names: Fu
+    given-names: Winston
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+preferred-citation:
+  type: article
+  title: "The Computational Complexity of Full Retention under Marginal and Joint Correctness Information with Positive Error Tolerance"
+  authors:
+    - family-names: Fu
+      given-names: Winston
+  journal: "Journal of Combinatorial Optimization"
+  status: submitted
+  year: 2026

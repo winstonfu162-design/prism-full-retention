@@ -1,0 +1,21 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\sffamily\small,inner sep=.4mm}]
+\path[use as bounding box] (0,0) rectangle (119,33);
+\foreach \x/\a in {42/0.030,54/0.035,66/0.040,90/0.050,114/0.060}{
+ \draw[black!60,densely dashed,line width=.4pt] (\x,7)--(\x,32);
+ \node at (\x,4.5) {\a};
+}
+\node[anchor=west] at (0,4.5) {Extra release mass \(z\)};
+\node[anchor=west] at (0,27) {Small subsets};
+\node[anchor=west] at (0,18) {Ordinary caps};
+\node[anchor=west] at (0,9) {Active cap added};
+\foreach \y in {27,18,9}{\draw[black!70,line width=.45pt] (41,\y)--(115,\y);}
+\foreach \x in {66,114}{\draw[fill=white,line width=.85pt] (\x,27) circle (1.25);}
+\draw[line width=1.5pt] (54,18)--(90,18);
+\foreach \x in {54,90}{\fill (\x,18) circle (1.12);}
+\fill (90,9) circle (1.12);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1 @@
+PASS 33160 one-branch comparisons | 288 ordinary + 288 active-risk + 288 removed-cap intervals | thinning, cases and tails
